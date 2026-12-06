@@ -36,7 +36,7 @@ cd Python_exam_portal
 3. Run the application:
 
 ```bash
-python3 exam_portal.py
+python3 exam__portal.py
 ```
 
 ## 📂 Project Structure
@@ -44,7 +44,7 @@ python3 exam_portal.py
 ```text
 Python_exam_portal/
 │
-├── exam_portal.py
+├── exam__portal.py
 └── README.md
 ```
 
